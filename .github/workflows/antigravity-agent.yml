@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   agent:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 45
     steps:
       # Pinned to commits: a tag can be moved, a commit can't.
